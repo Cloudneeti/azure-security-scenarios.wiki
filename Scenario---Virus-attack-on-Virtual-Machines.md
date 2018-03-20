@@ -59,6 +59,8 @@ Anti-malware Extension (Endpoint Protection) might take 5-10 mins to get install
 To perform attack follow steps mentioned previously in this article [here](https://github.com/AvyanConsultingCorp/azure-security-scenarios/wiki/Scenario---Virus-attack-on-Virtual-Machines#attack).
 
 However, this time when you try to download Eicar virus file, it will be immediately detected and will be quarantined by endpoint protection.
+![virus-attack-on-vm-1](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/virus-attack-on-vm-1.png)
+
 
 ## Detection using Endpoint protection client
 
@@ -71,8 +73,6 @@ To access endpoint protection client, you need to clean SCEP Policy on Windows w
 1. then run `.\ConfigSecurityPolicy.exe .\CleanUpPolicy.xml`
 1. Now, Go to Start --> Type **System Center Endpoint Protection** --> Go to **History** tab on SCEP Client window.
 1. You will notice Eicar Test Virus file under Quarantined items.
-![virus-attack-on-vm-1](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/virus-attack-on-vm-1.png)
-
 ![scep-history](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/scep-history.PNG)
 
 ## Detection using OMS.
