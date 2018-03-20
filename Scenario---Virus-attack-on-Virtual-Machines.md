@@ -44,20 +44,26 @@ Azure Security Center gives you recommendations and also allows you to perform r
 
 # Attack & Detection
 
-Anti-malware Extension (Endpoint Protection) might take 5-10 mins to get installed on a VM. Hence, we will use another VM with Suffix '-1' which already has Anti-malware extension installed further for our Demo. 
+Anti-malware Extension (Endpoint Protection) might take 5-10 mins to get installed on a VM. Hence, you will use another VM with Suffix '-1' which already has Anti-malware extension installed further for our Demo. 
 
 To perform attack follow steps mentioned previously in this article [here](https://github.com/AvyanConsultingCorp/azure-security-scenarios/wiki/Scenario---Virus-attack-on-Virtual-Machines#attack).
 
-However, this time when we try to download Eicar virus file, it will be immediately detected and will be quarantined by endpoint protection.
+However, this time when you try to download Eicar virus file, it will be immediately detected and will be quarantined by endpoint protection.
 
 ## Detection using Endpoint protection client
 
-When
+When you try to access SCEP, you will get restricted access error. 
+Image
 
+To access endpoint protection client, you need to clean SCEP Policy on Windows workstation or server.
+1. Open **Powershell**
+1. Go to `cd "C:\Program Files\Microsoft Security Client"`
+1. then run `.\ConfigSecurityPolicy.exe .\CleanUpPolicy.xml`
+1. Now, Go to Start --> Type **System Center Endpoint Protection** --> Go to **History** tab on SCEP Client window.
+1. You will notice Eicar Test Virus file under Quarantined items.
+Image
 
 ## Detection using OMS.
-
-
 
 
 
