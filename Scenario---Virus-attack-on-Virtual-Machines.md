@@ -65,9 +65,10 @@ Image
 
 ## Detection using OMS.
 
+1. Go to **Azure Portal** --> navigate to resource group **<case no>-virus-attack-on-vm**
+1. Go to **Log analytics** --> Click on **Log Search** --> Type query `search "eicar"`
 
-
-
+You will notice events related to Quarantined items. It might take few mins for OMS to pull logs from virtual machine, so if you don't get any search results, please try again after sometime.
 
 
 
