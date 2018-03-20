@@ -42,9 +42,27 @@ Azure Security Center gives you recommendations and also allows you to perform r
 
 3. Select your VM with Suffix '-0' and Click on Install on VM. This will install endpoint protection on the VM.
 
-# Detection
+# Attack & Detection
 
-Antimalware Extension (Endpoint Protection) might take 5-10 mins to get installed on a VM. Hence, we will use another VM with Suffix '-1' which already has Antimalware extension installed further for our Demo. 
+Anti-malware Extension (Endpoint Protection) might take 5-10 mins to get installed on a VM. Hence, we will use another VM with Suffix '-1' which already has Anti-malware extension installed further for our Demo. 
+
+To perform attack follow steps mentioned previously in this article [here](https://github.com/AvyanConsultingCorp/azure-security-scenarios/wiki/Scenario---Virus-attack-on-Virtual-Machines#attack).
+
+However, this time when we try to download Eicar virus file, it will be immediately detected and will be quarantined by endpoint protection.
+
+## Detection using Endpoint protection client
+
+When
+
+
+## Detection using OMS.
+
+
+
+
+
+
+
 
 
 
