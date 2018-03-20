@@ -6,6 +6,16 @@
 `cd $Home\CloudDrive `
 1. Clone Azure-Security-Scenarios repos to CloudDrive.
 `git clone https://github.com/AvyanConsultingCorp/azure-security-scenarios.git`
+1. Change directory to azure-security-scenarios 
+`cd .\azure-security-scenarios\`
+1. Run `.\deploy-azuresecurityscenarios.ps1 -Help` to get list of supported scenarios 
+
+1. If you are using CloudShell you can simply pass 2 parameters to run the deployment.
+`.\deploy-azuresecurityscenarios.ps1 -Scenario "virus-attack-on-vm" -Command <Deploy | Attack | Remediate > -Verbose`
+
+1. However, if you are running on a local machine pass additional parameters to connect to subscription and run the deployment.
+
+`.\deploy-azuresecurityscenarios.ps1 -SubscriptionId <subscriptionId> -UserName <username> -Password <securePassword> -Scenario <scenario> -Command <Deploy | Attack | Remediate > -Verbose`
 
 # Attack
 
