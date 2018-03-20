@@ -63,7 +63,7 @@ However, this time when you try to download Eicar virus file, it will be immedia
 ## Detection using Endpoint protection client
 
 When you try to access SCEP, you will get restricted access error. 
-Image
+![restricted-access-on-endpoint-protection](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/restricted-access-on-endpoint-protection.PNG)
 
 To access endpoint protection client, you need to clean SCEP Policy on Windows workstation or server.
 1. Open **Powershell**
@@ -71,12 +71,19 @@ To access endpoint protection client, you need to clean SCEP Policy on Windows w
 1. then run `.\ConfigSecurityPolicy.exe .\CleanUpPolicy.xml`
 1. Now, Go to Start --> Type **System Center Endpoint Protection** --> Go to **History** tab on SCEP Client window.
 1. You will notice Eicar Test Virus file under Quarantined items.
-Image
+![virus-attack-on-vm-1](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/virus-attack-on-vm-1.png)
+
+![scep-history](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/scep-history.PNG)
 
 ## Detection using OMS.
 
 1. Go to **Azure Portal** --> navigate to resource group **<case no>-virus-attack-on-vm**
+![log-analytics](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/log-analytics.png)
+
 1. Go to **Log analytics** --> Click on **Log Search** --> Type query `search "eicar"`
+![log-search](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/log-search.png)
+
+![search-eicar](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/search-eicar.png)
 
 You will notice events related to Quarantined items. It might take few mins for OMS to pull logs from virtual machine, so if you don't get any search results, please try again after sometime.
 
