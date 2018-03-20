@@ -30,12 +30,23 @@ Attack on VM without an Endpoint Protection.
 7. If IE blocks downloading, Go to View Downloads --> Right Click on File and Select Download Unsafe File.
 ![download-test-virus-file](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/download-test-virus-file.png)
 
-8. You will notice that Virus file gets downloads successfully on VM.
+8. You will notice that Virus file gets downloads successfully on VM indicating attack was successful.
 
 # Prevention
 
+Azure Security Center gives you recommendations and also allows you to perform remediation steps from the console itself.
+
+1. Go to Home > Security Center - Overview > Compute > Endpoint protection issues > Endpoint Protection not installed on Azure VMs
+
+2. You will notice your VM with Suffix '-0' is listed with various other VMs which does not have endpoint protection installed.
+
+3. Select your VM with Suffix '-0' and Click on Install on VM. This will install endpoint protection on the VM.
+
 # Detection
 
-# Mitigation
+Antimalware Extension (Endpoint Protection) might take 5-10 mins to get installed on a VM. Hence, we will use another VM with Suffix '-1' which already has Antimalware extension installed further for our Demo. 
 
-# Remediation
+
+
+
+
