@@ -32,7 +32,7 @@ Attack on VM without an Endpoint Protection.
 
 1. Go to Azure Portal --> Select Resource Groups services --> Select Resource Group - "prefix-virus-attack-on-vm-workload"
 
-2. Select VM with Suffix '-0' 
+2. Select VM with name 'vm-without-ep'.
 
 ![vm-without-endpointprotection](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/vm-wo-endpoint-protection.PNG)
 
@@ -57,14 +57,14 @@ Azure Security Center gives you recommendations and also allows you to perform r
 
 1. Go to Home > Security Center - Overview > Compute > Endpoint protection issues > Endpoint Protection not installed on Azure VMs
 
-2. You will notice your VM with Suffix '-0' is listed with various other VMs which does not have endpoint protection installed.
+2. You will notice your VM with name "vm-without-ep" is listed with various other VMs which does not have endpoint protection installed.
 
-3. Select your VM with Suffix '-0' and Click on Install on VM. This will install endpoint protection on the VM
+3. Select your VM with name "vm-without-ep" and Click on Install on VM. This will install endpoint protection on the VM
 ![install-endpoint-protection](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/install-endpoint-protection.png)
 
 # Attack & Detection
 
-Anti-malware Extension (Endpoint Protection) might take 5-10 mins to get installed on a VM. Hence, you will use another VM with Suffix '-1' which already has Anti-malware extension installed further for our Demo. 
+Anti-malware Extension (Endpoint Protection) might take 5-10 mins to get installed on a VM. Hence, you will use another VM with name "vm-with-ep" which already has Anti-malware extension installed further for our Demo. 
 
 To perform attack follow steps mentioned previously in this article [here](https://github.com/AvyanConsultingCorp/azure-security-scenarios/wiki/Scenario---Virus-attack-on-Virtual-Machines#attack).
 
