@@ -10,18 +10,18 @@
 `cd .\azure-security-scenarios\`
 1. Run `.\deploy-azuresecurityscenarios.ps1 -Help` to get list of supported scenarios 
 
-1. If you are using CloudShell you can simply pass 2 parameters to run the deployment.
-`.\deploy-azuresecurityscenarios.ps1 -Scenario "virus-attack-on-vm" -Command <Deploy | Attack | Remediate > -Verbose`
+1. If you are using Cloud Shell you can simply pass 2 parameters to run the deployment.
+`.\deploy-azuresecurityscenarios.ps1 -Scenario "virus-attack-on-vm" -Command Deploy [<Deploy | Attack | Remediate>] -Verbose`
 
 1. However, if you are running on a local machine pass additional parameters to connect to subscription and run the deployment.
 
-`.\deploy-azuresecurityscenarios.ps1 -SubscriptionId <subscriptionId> -UserName <username> -Password <securePassword> -Scenario <scenario> -Command <Deploy | Attack | Remediate > -Verbose`
+`.\deploy-azuresecurityscenarios.ps1 -SubscriptionId <subscriptionId> -UserName <username> -Password <securePassword> -Scenario <scenario> -Command Deploy [<Deploy | Attack | Remediate>] -Verbose`
 
 # Attack
 
 Attack on VM without an Endpoint Protection.
 
-1. Go to Azure Portal --> Select Resource Groups services --> Select Resource Group - "case-no-virus-attack-on-vm-workload"
+1. Go to Azure Portal --> Select Resource Groups services --> Select Resource Group - "<prefix>-virus-attack-on-vm-workload"
 
 2. Select VM with Suffix '-0' 
 
@@ -62,7 +62,6 @@ To perform attack follow steps mentioned previously in this article [here](https
 However, this time when you try to download Eicar virus file, it will be immediately detected and will be quarantined by endpoint protection.
 ![virus-attack-on-vm-1](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/virus-attack-on-vm-1.png)
 
-
 ## Detection using Endpoint protection client
 
 When you try to access SCEP, you will get restricted access error. 
@@ -86,7 +85,7 @@ To access endpoint protection client, you need to clean SCEP Policy on Windows w
 
 ![search-eicar](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/search-eicar.png)
 
-You will notice events related to Quarantined items. It might take few mins for OMS to pull logs from virtual machine, so if you don't get any search results, please try again after sometime.
+You will notice events related to Quarantined items. It might take few minutes for OMS to pull logs from virtual machine, so if you don't get any search results, please try again after sometime.
 
 
 
