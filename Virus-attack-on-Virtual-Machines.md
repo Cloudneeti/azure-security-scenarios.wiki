@@ -34,7 +34,7 @@ Attack on VM without an Endpoint Protection.
 
 2. Select VM with name 'vm-without-ep'.
 
-![vm-without-endpointprotection](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/vm-wo-endpoint-protection.PNG)
+![vm-wo-endpoint-protection](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/vm-wo-endpoint-protection.PNG)
 
 3. On Properties Page --> Click Connect to Download RDP file --> Save and Open RDP file.
 ![access-vm-0](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/access-vm-0.png)
