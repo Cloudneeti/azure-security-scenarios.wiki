@@ -75,7 +75,7 @@ To access endpoint protection client, you need to clean SCEP Policy on Windows w
 1. You will notice Eicar Test Virus file under Quarantined items.
 ![scep-history](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/scep-history.PNG)
 
-## Detection using OMS.
+## Detection using centralised OMS.
 
 1. Go to **Azure Portal** --> navigate to resource group **<case no>-virus-attack-on-vm**
 ![log-analytics](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/log-analytics.png)
@@ -87,8 +87,8 @@ To access endpoint protection client, you need to clean SCEP Policy on Windows w
 
 You will notice events related to Quarantined items. It might take few minutes for OMS to pull logs from virtual machine, so if you don't get any search results, please try again after sometime.
 
-
-
-
-
+References -
+http://www.eicar.org/
+https://docs.microsoft.com/en-us/azure/security/azure-security-antimalware
+https://docs.microsoft.com/en-us/azure/operations-management-suite/operations-management-suite-overview
 
