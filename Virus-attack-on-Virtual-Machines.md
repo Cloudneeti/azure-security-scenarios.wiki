@@ -21,7 +21,7 @@
 
 Attack on VM without an Endpoint Protection.
 
-1. Go to Azure Portal --> Select Resource Groups services --> Select Resource Group - "<prefix>-virus-attack-on-vm-workload"
+1. Go to Azure Portal --> Select Resource Groups services --> Select Resource Group - "prefix-virus-attack-on-vm-workload"
 
 2. Select VM with Suffix '-0' 
 
