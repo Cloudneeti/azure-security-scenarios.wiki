@@ -50,7 +50,8 @@ Azure Security Center gives you recommendations and also allows you to perform r
 
 2. You will notice your VM with Suffix '-0' is listed with various other VMs which does not have endpoint protection installed.
 
-3. Select your VM with Suffix '-0' and Click on Install on VM. This will install endpoint protection on the VM.
+3. Select your VM with Suffix '-0' and Click on Install on VM. This will install endpoint protection on the VM
+![install-endpoint-protection](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/install-endpoint-protection.png)
 
 # Attack & Detection
 
