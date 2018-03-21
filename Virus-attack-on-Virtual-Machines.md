@@ -2,15 +2,24 @@
 
 1. Copy repository clone URL - https://github.com/AvyanConsultingCorp/azure-security-scenarios.git
 1. Go to Edge Browser and Open [Azure Cloud Shell](https://shell.azure.com/)
-1. Change directory to CloudDrive directory
+1. Change directory to CloudDrive directory 
+
 `cd $Home\CloudDrive `
+
 1. Clone Azure-Security-Scenarios repos to CloudDrive.
+
 `git clone https://github.com/AvyanConsultingCorp/azure-security-scenarios.git`
-1. Change directory to azure-security-scenarios 
+
+1. Change directory to azure-security-scenarios
+ 
 `cd .\azure-security-scenarios\`
-1. Run `.\deploy-azuresecurityscenarios.ps1 -Help` to get list of supported scenarios 
+
+1. Run below to get list of supported scenarios
+
+`.\deploy-azuresecurityscenarios.ps1 -Help`
 
 1. If you are using Cloud Shell you can simply pass 2 parameters to run the deployment.
+
 `.\deploy-azuresecurityscenarios.ps1 -Scenario "virus-attack-on-vm" -Command Deploy [<Deploy | Attack | Remediate>] -Verbose`
 
 1. However, if you are running on a local machine pass additional parameters to connect to subscription and run the deployment.
@@ -69,8 +78,14 @@ When you try to access SCEP, you will get restricted access error.
 
 To access endpoint protection client, you need to clean SCEP Policy on Windows workstation or server.
 1. Open **Powershell**
-1. Go to `cd "C:\Program Files\Microsoft Security Client"`
-1. then run `.\ConfigSecurityPolicy.exe .\CleanUpPolicy.xml`
+1. Go to 
+
+`cd "C:\Program Files\Microsoft Security Client"`
+
+1. then run 
+
+`.\ConfigSecurityPolicy.exe .\CleanUpPolicy.xml`
+
 1. Now, Go to Start --> Type **System Center Endpoint Protection** --> Go to **History** tab on SCEP Client window.
 1. You will notice Eicar Test Virus file under Quarantined items.
 ![scep-history](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/scep-history.PNG)
@@ -88,7 +103,11 @@ To access endpoint protection client, you need to clean SCEP Policy on Windows w
 You will notice events related to Quarantined items. It might take few minutes for OMS to pull logs from virtual machine, so if you don't get any search results, please try again after sometime.
 
 References -
+
 http://www.eicar.org/
+
 https://docs.microsoft.com/en-us/azure/security/azure-security-antimalware
+
 https://docs.microsoft.com/en-us/azure/operations-management-suite/operations-management-suite-overview
+
 
