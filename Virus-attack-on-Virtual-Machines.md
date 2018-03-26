@@ -79,11 +79,11 @@ To access endpoint protection client, you need to clean SCEP Policy on Windows w
 1. Open **Powershell**
 1. Go to 
 
-`cd "C:\Program Files\Microsoft Security Client"`
+   `cd "C:\Program Files\Microsoft Security Client"`
 
 1. then run 
 
-`.\ConfigSecurityPolicy.exe .\CleanUpPolicy.xml`
+   `.\ConfigSecurityPolicy.exe .\CleanUpPolicy.xml`
 
 1. Now, Go to Start --> Type **System Center Endpoint Protection** --> Go to **History** tab on SCEP Client window.
 1. You will notice Eicar Test Virus file under Quarantined items.
