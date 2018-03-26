@@ -1,30 +1,29 @@
 # Deploy
 
-1. Copy repository clone URL - https://github.com/AvyanConsultingCorp/azure-security-scenarios.git
 1. Go to Edge Browser and Open [Azure Cloud Shell](https://shell.azure.com/)
 1. Change directory to CloudDrive directory 
 
-`cd $Home\CloudDrive `
+   `cd $Home\CloudDrive `
 
 1. Clone Azure-Security-Scenarios repos to CloudDrive.
 
-`git clone https://github.com/AvyanConsultingCorp/azure-security-scenarios.git`
+   `git clone https://github.com/AvyanConsultingCorp/azure-security-scenarios.git`
 
 1. Change directory to azure-security-scenarios
  
-`cd .\azure-security-scenarios\`
+   `cd .\azure-security-scenarios\`
 
 1. Run below to get list of supported scenarios
 
-`.\deploy-azuresecurityscenarios.ps1 -Help`
+   `.\deploy-azuresecurityscenarios.ps1 -Help`
 
 1. If you are using Cloud Shell you can simply pass 2 parameters to run the deployment.
 
-`.\deploy-azuresecurityscenarios.ps1 -Scenario "virus-attack-on-vm" -Command Deploy [<Deploy | Attack | Remediate>] -Verbose`
+   `.\deploy-azuresecurityscenarios.ps1 -Scenario "virus-attack-on-vm" -Command Deploy -Verbose`
 
 1. However, if you are running on a local machine pass additional parameters to connect to subscription and run the deployment.
 
-`.\deploy-azuresecurityscenarios.ps1 -SubscriptionId <subscriptionId> -UserName <username> -Password <securePassword> -Scenario <scenario> -Command Deploy [<Deploy | Attack | Remediate>] -Verbose`
+   `.\deploy-azuresecurityscenarios.ps1 -SubscriptionId <subscriptionId> -UserName <username> -Password <securePassword> -Scenario <scenario> -Command Deploy  -Verbose`
 
 # Attack
 
@@ -39,7 +38,7 @@ Attack on VM without an Endpoint Protection.
 3. On Properties Page --> Click Connect to Download RDP file --> Save and Open RDP file.
 ![access-vm-0](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/access-vm-0.png)
 
-4. Enter Username **vmadmin **and refer `virus-attack-on-vm\templates\azuredeploy.parameters.json` for deployment password.
+4. Enter loginid=vmadmin and pwd=GY45s@67hx!K 
 
 5. Open Server Manager and Disable Internet Explorer Enhanced Security Configuration.
 ![disable-internet-explorer-enhanced-security-configuration](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/disable-internet-explorer-enhanced-security-configuration.png)
