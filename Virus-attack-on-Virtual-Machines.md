@@ -97,7 +97,7 @@ To access endpoint protection client, you need to clean SCEP Policy on Windows w
 1. Go to **Log analytics** --> Click on **Log Search** --> Type query `search "eicar"`
 ![log-search](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/log-search.png)
 
-![search-eicar](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/search-eicar.png)
+   ![search-eicar](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/search-eicar.png)
 
 You will notice events related to Quarantined items. It might take few minutes for OMS to pull logs from virtual machine, so if you don't get any search results, please try again after sometime.
 
