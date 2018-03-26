@@ -65,7 +65,7 @@ Azure Security Center gives you recommendations and also allows you to perform r
 
 Anti-malware Extension (Endpoint Protection) might take 5-10 mins to get installed on a VM. Hence, you will use another VM with name "vm-with-ep" which already has Anti-malware extension installed further for our Demo using loginid=vmadmin and pwd=GY45s@67hx!K
 
-To perform attack follow steps mentioned previously in this article [here](https://github.com/AvyanConsultingCorp/azure-security-scenarios/wiki/Scenario---Virus-attack-on-Virtual-Machines#attack).
+To perform attack open Internet Explorer and Download [Eicar Test Virus File](https://secure.eicar.org/eicar.com.txt)
 
 However, this time when you try to download Eicar virus file, it will be immediately detected and will be quarantined by endpoint protection.
 ![virus-attack-on-vm-1](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/images/virus-attack-on-vm-1.png)
