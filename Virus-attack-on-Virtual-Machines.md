@@ -63,7 +63,7 @@ Azure Security Center gives you recommendations and also allows you to perform r
 
 # Attack & Detection
 
-Anti-malware Extension (Endpoint Protection) might take 5-10 mins to get installed on a VM. Hence, you will use another VM with name "vm-with-ep" which already has Anti-malware extension installed further for our Demo. 
+Anti-malware Extension (Endpoint Protection) might take 5-10 mins to get installed on a VM. Hence, you will use another VM with name "vm-with-ep" which already has Anti-malware extension installed further for our Demo using loginid=vmadmin and pwd=GY45s@67hx!K
 
 To perform attack follow steps mentioned previously in this article [here](https://github.com/AvyanConsultingCorp/azure-security-scenarios/wiki/Scenario---Virus-attack-on-Virtual-Machines#attack).
 
