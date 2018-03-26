@@ -1,6 +1,5 @@
 # Deploy
 
-1. Copy repository clone URL - https://github.com/AvyanConsultingCorp/azure-security-scenarios.git
 1. Go to Edge Browser and Open [Azure Cloud Shell](https://shell.azure.com/)
 1. Change directory to CloudDrive directory 
 
