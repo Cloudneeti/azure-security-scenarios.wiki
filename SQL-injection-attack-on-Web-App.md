@@ -1,1 +1,0 @@
-[SQL injection attack on a Web Application (Web App + SQL DB)](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/develop/scenarios/sql-injection-attack-on-webapp/documentation/webapp-sql-injection.md)
