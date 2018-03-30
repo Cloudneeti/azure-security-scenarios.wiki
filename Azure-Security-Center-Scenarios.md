@@ -1,4 +1,8 @@
 Welcome to Azure Security Center Scenarios wiki!
+> ##  
+> ## Please refer to the slide deck  [Azure Security - Proof of concepts.PPTX](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/develop/Solution_Architecture/Zero-Downtime%20Architecture.pptx)
+> ##  
+
 
 * [Virus attack on Virtual Machines](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/develop/scenarios/virus-attack-on-vm/documentation/virus-attack-vm.md)
 
