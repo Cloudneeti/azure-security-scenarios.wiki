@@ -1,1 +1,0 @@
-[XSS attack on Azure Web App](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/develop/scenarios/xss-attack-on-webapp/documentation/webapp-xss.md)
