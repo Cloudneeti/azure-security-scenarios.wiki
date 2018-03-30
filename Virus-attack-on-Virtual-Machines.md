@@ -1,1 +1,0 @@
-[Virus attack on Virtual Machines](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/develop/scenarios/virus-attack-on-vm/documentation/virus-attack-vm.md)
