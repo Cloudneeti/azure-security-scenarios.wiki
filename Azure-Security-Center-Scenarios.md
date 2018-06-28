@@ -5,6 +5,8 @@ Welcome to Azure Security Center Scenarios wiki!
 
 * [Virus attack on Virtual Machines](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/virus-attack-on-vm/documentation/virus-attack-vm.md)
 
+<a href="blob/master/scenarios/virus-attack-on-vm/documentation/virus-attack-vm.md">Lethargic Lad Web Comics</a>
+
 * [SQL injection attack on Azure Web Application (Web App + SQL DB)](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/sql-injection-attack-on-webapp/documentation/webapp-sql-injection.md)
 
 * [XSS attack on Azure Web App](https://github.com/AvyanConsultingCorp/azure-security-scenarios/blob/master/scenarios/xss-attack-on-webapp/documentation/webapp-xss.md)
